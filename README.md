@@ -4,7 +4,7 @@ An end-to-end e-commerce sales analysis and interactive Microsoft Excel dashboar
 
 ---
 
-## 📊 Key Metrics & KPIs
+## Key Metrics & KPIs
 
 * **Total Revenue:** ₹21,176,377 (~₹2.12 Cr)
 * **Total Orders:** 31,047
@@ -15,7 +15,7 @@ An end-to-end e-commerce sales analysis and interactive Microsoft Excel dashboar
 
 ---
 
-## 🔍 Key Insights
+## Key Insights
 
 1. **Gender & Age Demographics:**
    * **Women** drove **64.05%** of total revenue (₹13,562,773) compared to **Men** at **35.95%** (₹7,613,604).
@@ -43,7 +43,7 @@ An end-to-end e-commerce sales analysis and interactive Microsoft Excel dashboar
 
 ---
 
-## 🛠️ Tools & Techniques Used
+## Tools & Techniques Used
 
 * **Microsoft Excel:** Data cleaning, formatting, Pivot Tables, Pivot Charts, and Slicers.
 * **Dashboard Design:** Consolidated 6 interactive visualizations (Bar & Pie charts) with dynamic slicers on the `vrinda store 2022` dashboard sheet.
@@ -51,7 +51,7 @@ An end-to-end e-commerce sales analysis and interactive Microsoft Excel dashboar
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 ├── Vrinda_Store_Annual_Report_2022.xlsx   # Excel workbook with raw data, pivot tables, and dashboard
