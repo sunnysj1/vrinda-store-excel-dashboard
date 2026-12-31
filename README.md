@@ -61,7 +61,7 @@ An end-to-end e-commerce sales analysis and interactive Microsoft Excel dashboar
 
 ---
 
-## 🚀 How to View
+## How to View
 
 1. Download `Vrinda_Store_Annual_Report_2022.xlsx`.
 2. Open it in **Microsoft Excel** (Excel 2010 or later recommended for full slicer support).
